@@ -189,7 +189,6 @@ Building authentication, session handling, and an admin interface from the devel
 
 ## Contact
 
-📧 reachyousefalturki@gmail.com · 📱 +966 55 391 8672
+📧 reachyousefalturki@gmail.com
 💼 [linkedin.com/in/reachyousefalturki](https://www.linkedin.com/in/reachyousefalturki)
-📍 Madinah, Saudi Arabia — open to relocation and on-site roles
 🗣️ Arabic (native) · English (professional)
