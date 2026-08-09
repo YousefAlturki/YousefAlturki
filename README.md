@@ -3,18 +3,18 @@
 <a href="https://profile.hackthebox.com/profile/019fafa9-ea3e-7019-a26d-d2ff4d589b29"><img src="https://img.shields.io/badge/-Hack%20The%20Box-9FEF00?&style=for-the-badge&logo=hackthebox&logoColor=black" /></a>
 <a href="https://tryhackme.com/p/CrypticCat"><img src="https://img.shields.io/badge/-TryHackMe%20Top%205%25-212C42?&style=for-the-badge&logo=tryhackme&logoColor=white" /></a>
 
-Cybersecurity student at the University of Prince Mugrin with a strong focus on offensive security — vulnerability assessment, penetration testing, and turning findings into clear, actionable reports. I build and break things in my own lab, hold three practical penetration testing certifications, and I'm looking for an internship where I can apply that under an experienced offensive security team.
+Cybersecurity student at the University of Prince Mugrin with a strong focus on offensive security vulnerability assessment, penetration testing, and turning findings into clear, actionable reports. I build and break things in my own lab, hold three practical penetration testing certifications, and I'm looking for an internship where I can apply that under an experienced offensive security team.
 
 ## Objective
 
-My focus is offensive security. I hold **eJPT, eCPPT, and eWPTX** — three practical, exam-based certifications covering network and advanced web application penetration testing, each assessed through a hands-on engagement and a written report rather than multiple choice. I am currently working toward **OSCP+** and looking to join an offensive security / VAPT team as an intern, where I can learn from experienced testers and contribute to real assessments.
+My focus is offensive security. I hold **eJPT, eCPPT, and eWPTX** three practical, exam-based certifications covering network and advanced web application penetration testing, each assessed through a hands-on engagement and a written report rather than multiple choice. I am currently working toward **OSCP+** and looking to join an offensive security / VAPT team as an intern, where I can learn from experienced testers and contribute to real assessments.
 
 ## Skills
 
 | Skill | Associated Project |
 | ----- | ------------------ |
-| Full VAPT Cycle — Recon, Vuln Assessment, Exploitation, Privilege Escalation, Post-Exploitation | [Home Lab](https://github.com/YousefAlturki/vapt-lab) |
-| Web Application Testing — OWASP Top 10, JWT attacks, Burp Suite workflows | [Web Security Write-Ups](https://github.com/YousefAlturki/web-security-writeups) |
+| Full VAPT Cycle Recon, Vuln Assessment, Exploitation, Privilege Escalation, Post-Exploitation | [Home Lab](https://github.com/YousefAlturki/vapt-lab) |
+| Web Application Testing OWASP Top 10, JWT attacks, Burp Suite workflows | [Web Security Write-Ups](https://github.com/YousefAlturki/web-security-writeups) |
 | Python Tooling, Distributed Systems, and Password Attack Concepts | [Distributed Password Cracker](https://github.com/YousefAlturki/distributed-password-cracker) |
 | Penetration Test Reporting, Remediation, and MITRE ATT&CK Mapping | [Pentest Report Template](https://github.com/YousefAlturki/pentest-report-template) |
 | Attacker Behaviour Analysis and Threat Observation | [Honeypot Deployment](https://github.com/YousefAlturki/honeypot) |
@@ -37,11 +37,8 @@ My focus is offensive security. I hold **eJPT, eCPPT, and eWPTX** — three prac
 ### Web Application
 <div>
     <img src="https://img.shields.io/badge/-Burp%20Suite%20Pro-FF6633?&style=for-the-badge&logo=burpsuite&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Turbo%20Intruder-FF6633?&style=for-the-badge&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Param%20Miner-FF6633?&style=for-the-badge&logoColor=white" />
     <img src="https://img.shields.io/badge/-SQLMap-CC0000?&style=for-the-badge&logoColor=white" />
     <img src="https://img.shields.io/badge/-Nuclei-1A73E8?&style=for-the-badge&logoColor=white" />
-    <img src="https://img.shields.io/badge/-ysoserial-6E4B9E?&style=for-the-badge&logoColor=white" />
     <img src="https://img.shields.io/badge/-OWASP%20ZAP-00549E?&style=for-the-badge&logo=owasp&logoColor=white" />
 </div>
 
@@ -128,7 +125,7 @@ My focus is offensive security. I hold **eJPT, eCPPT, and eWPTX** — three prac
 
 **eWPTX — Web-application Penetration Tester eXtreme** · advanced web application exploitation: filter and WAF bypass, advanced SQL injection, deserialization, and chained attack paths, assessed through a full practical exam with a professional report deliverable.
 
-**eCPPT — Certified Professional Penetration Tester** · end-to-end network penetration testing: exploitation, privilege escalation, pivoting, and post-exploitation, assessed on a hands-on engagement with a written report.
+**eCPPT — Certified Professional Penetration Tester (AD env)** · end-to-end network penetration testing: exploitation, privilege escalation, pivoting, and post-exploitation, assessed on a hands-on engagement with a written report.
 
 **eJPT — Junior Penetration Tester** · foundational practical penetration testing across networking, enumeration, and exploitation.
 
@@ -148,9 +145,9 @@ Networking foundations from **Cisco Networking Academy** (Dec 2024), the **NCA/S
 
 ## Hands-On Practice
 
-- **TryHackMe** — ranked in the **top 5% of users globally** · [profile](https://tryhackme.com/p/CrypticCat)
-- **Hack The Box** — actively working through machines, currently focused on Active Directory and web exploitation paths · [profile](https://profile.hackthebox.com/profile/019fafa9-ea3e-7019-a26d-d2ff4d589b29)
-- **PortSwigger Web Security Academy** — 30 labs solved (18 Apprentice, 12 Practitioner) across SQL injection, XSS, CSRF, SSRF, access control, and authentication, with write-ups in [Web Security Write-Ups](https://github.com/YousefAlturki/web-security-writeups)
+- **TryHackMe** ranked in the **top 5% of users globally** · [profile](https://tryhackme.com/p/CrypticCat)
+- **Hack The Box** actively working through machines, currently focused on Active Directory and web exploitation paths · [profile](https://profile.hackthebox.com/profile/019fafa9-ea3e-7019-a26d-d2ff4d589b29)
+- **PortSwigger Web Security Academy** 30 labs solved (18 Apprentice, 12 Practitioner) across SQL injection, XSS, CSRF, SSRF, access control, and authentication, with write-ups in [Web Security Write-Ups](https://github.com/YousefAlturki/web-security-writeups)
 - **CTFs** — 100+ challenges solved across web, network, and privilege escalation
 
 ## Home Lab — VAPT Practice Environment
