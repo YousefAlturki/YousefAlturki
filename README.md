@@ -13,6 +13,7 @@ I'm also interested in learning how to use **Agentic AI** in offensive security,
 | Project | What it shows |
 | --- | --- |
 | [VAPT Home Lab](https://github.com/YousefAlturki/vapt-lab) | Built an isolated network assessment environment to practice documenting findings and recommending fixes. |
+| [Distributed Password Cracker](https://github.com/YousefAlturki/distributed-password-cracker) | A Python-based distributed computing project using ZeroMQ, demonstrating parallel processing, workload distribution, and password security concepts. |
 | [Book eStore](https://github.com/m01yyad/bookEstore) | Contributed to a Django team project by setting up the backend structure, book model, admin configuration, and database migrations. |
 
 ## Published security research
