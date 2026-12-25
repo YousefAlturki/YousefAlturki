@@ -1,6 +1,6 @@
 # Yousef Alturki
 
-**Offensive Security · Penetration Testing · Source Code Review**
+**Offensive Security · Penetration Testing · Source Code Review · AI Security**
 
 I test applications and networks, trace security issues back to the code, and write reports developers can use to fix them.
 
