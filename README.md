@@ -18,7 +18,7 @@ I discovered and responsibly disclosed an authorization flaw that exposed sensit
 
 | Work | Contribution |
 | --- | --- |
-| [Gately Security Advisory](https://github.com/wangwanjie/gately/security/advisories/GHSA-m6h7-mm5r-r53q) | Identified a gap between read-only permissions and the data users could access. |
+| [Gately Security Advisory](https://github.com/wangwanjie/gately/security/advisories/GHSA-m6h7-mm5r-r53q) | I used an LLM to narrow the review scope and prioritize areas to investigate. I identified and reported an authorization flaw affecting read-only users. |
 | [VAPT Home Lab](https://github.com/YousefAlturki/vapt-lab) | Built an isolated lab and documented findings, evidence, and remediation in a [sample assessment](https://github.com/YousefAlturki/vapt-lab/blob/main/metasploitable2.md). |
 | [Penetration Testing Report Template](templates/Penetration_Testing_Report_Template.docx) | Designed a Word template that connects business impact to evidence, fixes, and retest results. |
 | [Source Code Review Report Template](templates/Source_Code_Review_Report_Template.docx) | Created a Word template for tracing findings from specific lines of code to fixes and regression tests. |
